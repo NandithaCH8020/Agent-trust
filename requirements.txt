@@ -1,0 +1,6 @@
+streamlit
+pandas
+cryptography
+hindsight-client
+google-genai
+reportlab
